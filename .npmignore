@@ -1,0 +1,10 @@
+node_modules/
+src/
+tests/
+.gitignore
+.npmignore
+coverage/
+*.tsbuildinfo
+.DS_Store
+corekit-docs.html
+index.html

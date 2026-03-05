@@ -1,0 +1,88 @@
+{
+  "name": "@cl3m/corekit",
+  "version": "0.1.1",
+  "description": "A general-purpose utility library for strings, arrays, objects, and dates — with a CLI.",
+  "author": "Clement",
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "corekit": "./dist/cli/index.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./strings": {
+      "types": "./dist/strings/index.d.ts",
+      "import": "./dist/strings/index.js",
+      "require": "./dist/strings/index.cjs"
+    },
+    "./arrays": {
+      "types": "./dist/arrays/index.d.ts",
+      "import": "./dist/arrays/index.js",
+      "require": "./dist/arrays/index.cjs"
+    },
+    "./objects": {
+      "types": "./dist/objects/index.d.ts",
+      "import": "./dist/objects/index.js",
+      "require": "./dist/objects/index.cjs"
+    },
+    "./dates": {
+      "types": "./dist/dates/index.d.ts",
+      "import": "./dist/dates/index.js",
+      "require": "./dist/dates/index.cjs"
+    },
+    "./browser": {
+      "types": "./dist/browser.d.ts",
+      "import": "./dist/browser.esm.js",
+      "script": "./dist/browser.global.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "lint": "eslint src",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsup": "^8.3.0",
+    "typescript": "^5.7.0",
+    "vitest": "^2.1.0"
+  },
+  "keywords": [
+    "utils",
+    "utilities",
+    "helpers",
+    "strings",
+    "arrays",
+    "objects",
+    "dates",
+    "toolkit",
+    "corekit"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/clemdevlin/corekit"
+  },
+  "browser": "./dist/browser.global.js"
+}
